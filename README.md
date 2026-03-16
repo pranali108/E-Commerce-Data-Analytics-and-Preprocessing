@@ -43,18 +43,18 @@ Key dataset features:
 E-Commerce-Customer-Behavior-Analysis
 │
 ├── data
-│ └── ecommerce_dataset.csv
+│   └── ecommerce_dataset.csv
 │
 ├── notebooks
-│ └── EDA_Analysis.ipynb
+│   └── EDA_Analysis.ipynb
 │
 ├── images
-│ └── price_distribution.png
-│ └── age_group_distribution.png
-│ └── correlation_heatmap.png
+│   ├── price_distribution.png
+│   ├── age_group_distribution.png
+│   └── correlation_heatmap.png
 │
 ├── cleaned_data
-│ └── Cleaned_Dataset2.csv
+│   └── Cleaned_Dataset2.csv
 │
 └── README.md
 
