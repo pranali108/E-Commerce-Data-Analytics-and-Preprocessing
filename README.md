@@ -40,6 +40,7 @@ Key dataset features:
 
 ## Project Structure
 
+```
 E-Commerce-Customer-Behavior-Analysis
 │
 ├── data
@@ -57,7 +58,7 @@ E-Commerce-Customer-Behavior-Analysis
 │   └── Cleaned_Dataset2.csv
 │
 └── README.md
-
+```
 
 ---
 
