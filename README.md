@@ -1,7 +1,7 @@
 # E-Commerce-Data-Analytics-and-Preprocessing
 Python EDA project analyzing customer behavior, including data cleaning, visualization, and feature engineering using Pandas, Matplotlib, and Seaborn.
 
-# E-Commerce Customer Behavior Analysis (EDA)
+## E-Commerce Customer Behavior Analysis (EDA)
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-orange)
